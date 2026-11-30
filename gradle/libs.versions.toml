@@ -15,7 +15,7 @@ java = "11"
 agp = "8.13.2"
 # https://github.com/TWiStErRob/net.twisterrob.gradle/releases
 twisterrob = "0.20"
-detekt = "2.0.0-alpha.6"
+detekt = "2.0.0-alpha.7"
 dependencyAnalysis = "3.21.0"
 kotlin = "2.3.21"
 kotlin-ksp = "2.3.14"
